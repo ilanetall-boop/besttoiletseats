@@ -15,4 +15,4 @@ service-account*
 
 # copies de travail : jamais en ligne (servies en 200, doublons des vraies pages)
 _backups/
-_rebuilds/\n
+_rebuilds/
